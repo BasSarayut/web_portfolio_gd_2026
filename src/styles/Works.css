@@ -1,0 +1,69 @@
+/* ── Works Page ───────────────────────────────────────────── */
+
+.works-hero {
+  padding: var(--space-4xl) 0 var(--space-xl);
+}
+
+/* ── Filter Tabs ─────────────────────────────────────── */
+.works__filters {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.works__filter-btn {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: var(--text-sm);
+  padding: 10px 24px;
+  border-radius: var(--radius-full);
+  color: var(--gray-500);
+  background: transparent;
+  border: 1px solid var(--gray-200);
+  transition: all var(--duration-fast) var(--ease-smooth);
+  cursor: pointer;
+}
+
+.works__filter-btn:hover {
+  color: var(--midnight-blue);
+  border-color: var(--aqua-teal);
+}
+
+.works__filter-btn--active {
+  background: linear-gradient(135deg, var(--aqua-teal), var(--aqua-teal-dark));
+  color: var(--white);
+  border-color: transparent;
+  box-shadow: var(--shadow-glow-teal);
+}
+
+/* ── Projects Grid ───────────────────────────────────── */
+.works-grid-section {
+  padding: var(--space-2xl) 0 var(--space-5xl);
+}
+
+.works__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+}
+
+.works__empty {
+  text-align: center;
+  color: var(--gray-400);
+  font-size: var(--text-lg);
+  padding: var(--space-4xl) 0;
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .works__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .works__grid {
+    grid-template-columns: 1fr;
+  }
+}

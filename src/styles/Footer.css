@@ -1,0 +1,104 @@
+/* ── Footer ──────────────────────────────────────────────── */
+
+.footer {
+  background: var(--midnight-blue-dark);
+  color: var(--gray-300);
+  margin-top: var(--space-5xl);
+}
+
+.footer__divider {
+  height: 3px;
+  background: linear-gradient(90deg, var(--aqua-teal), var(--soft-peach), var(--aqua-teal));
+  transform-origin: left center;
+  will-change: transform;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-3xl);
+  padding: var(--space-4xl) var(--space-xl);
+}
+
+/* Brand */
+.footer__logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: var(--text-xl);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.footer__logo-icon {
+  color: var(--aqua-teal);
+  flex-shrink: 0;
+}
+
+.footer__tagline {
+  margin-top: var(--space-md);
+  color: var(--gray-400);
+  max-width: 300px;
+  line-height: 1.6;
+}
+
+/* Columns */
+.footer__column-title {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--white);
+  margin-bottom: var(--space-lg);
+}
+
+.footer__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.footer__list a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--gray-400);
+  font-size: var(--text-sm);
+  transition: color var(--duration-fast) var(--ease-smooth);
+}
+
+.footer__list a:hover {
+  color: var(--aqua-teal);
+}
+
+/* Bottom */
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-lg) var(--space-xl);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: var(--text-sm);
+  color: var(--gray-500);
+}
+
+.footer__heart {
+  color: var(--soft-peach);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+    padding: var(--space-2xl) var(--space-md);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: var(--space-sm);
+    text-align: center;
+    padding: var(--space-lg) var(--space-md);
+  }
+}
